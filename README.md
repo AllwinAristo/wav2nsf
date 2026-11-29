@@ -1,5 +1,10 @@
 # project
-wav to nfs converter for nes. vibecoded fully and uploaded this, because there's currently no one way exists to do this. 
+wav to nfs converter for nes. inspired by 2-in-1 street dance + hit mouse nes rom. this rom uses original audio clip of famous ddr songs by slice a song into multiple dpcm file and stitch them together to create the illusion of nes playing actual song; but it just playing 1 bit dpcm file :D and this software uses similar approach but this version only do full 33khz now:( so length for a full song here is limited! around 4 mins!
+
+
+
+--------------------------------------------------------------------------------------------------------------------
+vibecoded fully and uploaded this, because there's currently no one way exists to do this. 
 let me update any changes in future.
 update 1: actual code uploaded. this is focused on python software and explictly tested and ran on linux mint myself. others who want this on other os can fork and change based on the os needed.
 step by step:
